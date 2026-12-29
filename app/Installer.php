@@ -24,7 +24,7 @@ final class Installer
             DB::insert('payment_accounts', ['method' => 'mpesa', 'name' => 'M-Pesa', 'provider' => 'Safaricom', 'account_type' => 'till', 'requires_reference' => 1, 'stk_enabled' => 1, 'sort_order' => 1]);
             DB::insert('payment_accounts', ['method' => 'bank', 'name' => 'Bank transfer', 'account_type' => 'current', 'requires_reference' => 1, 'sort_order' => 2]);
         }
-        if (!DB::val('SELECT COUNT(*) FROM categories')) DB::insert('categories', ['name' => 'General', 'color' => '#C4502A']);
+        if (!DB::val('SELECT COUNT(*) FROM categories')) DB::insert('categories', ['name' => 'General', 'color' => '#722F37']);
         if ($admin) {
             DB::insert('users', [
                 'role_id' => $roles['Owner'], 'first_name' => $admin['first_name'], 'last_name' => $admin['last_name'] ?? null,

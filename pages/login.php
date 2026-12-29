@@ -6,7 +6,7 @@ $logo = Settings::get('business_logo');
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#2B1B57">
+<meta name="theme-color" content="#000000">
 <title>Sign in · <?= e($biz) ?> · Mfuko POS</title>
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">

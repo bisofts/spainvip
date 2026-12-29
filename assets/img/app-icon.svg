@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><clipPath id="r"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#r)"><rect width="64" height="64" fill="#2B1B57"/>
-  <path d="M0 58h64v6H0z" fill="#C4502A"/><path d="M0 58h16v6H0z" fill="#1E8A5A"/><path d="M32 58h16v6H32z" fill="#E3A92B"/>
+  <defs><clipPath id="r"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#r)"><rect width="64" height="64" fill="#000000"/>
+  <path d="M0 58h64v6H0z" fill="#722F37"/><path d="M0 58h16v6H0z" fill="#1E8A5A"/><path d="M32 58h16v6H32z" fill="#C9A227"/>
   </g><g transform="translate(9 4) scale(.72)">
   <defs>
     <linearGradient id="mfBag" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F0713F"/>
-      <stop offset="1" stop-color="#A9361A"/>
+      <stop offset="0" stop-color="#8C3A45"/>
+      <stop offset="1" stop-color="#4E1D24"/>
     </linearGradient>
     <linearGradient id="mfGold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFD36E"/>
-      <stop offset="1" stop-color="#E39A22"/>
+      <stop offset="0" stop-color="#E6C55A"/>
+      <stop offset="1" stop-color="#A8841C"/>
     </linearGradient>
   </defs>
   <!-- geometric crown / cinched cloth -->
@@ -17,12 +17,12 @@
   <!-- pouch body -->
   <path d="M21.5 21C13.5 27 8 35 8 44c0 9.5 9 15 24 15s24-5.5 24-15c0-9-5.5-17-13.5-23z" fill="url(#mfBag)"/>
   <!-- mudcloth triangle band -->
-  <path d="M15.5 51.5h33" stroke="#7E2812" stroke-width="5" stroke-linecap="round" opacity=".45"/>
-  <path d="m14 54 2.5-4 2.5 4zm7 0 2.5-4 2.5 4zm7 0 2.5-4 2.5 4zm7 0 2.5-4 2.5 4zm7 0 2.5-4 2.5 4z" fill="#FFD36E" opacity=".9"/>
+  <path d="M15.5 51.5h33" stroke="#35131A" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+  <path d="m14 54 2.5-4 2.5 4zm7 0 2.5-4 2.5 4zm7 0 2.5-4 2.5 4zm7 0 2.5-4 2.5 4zm7 0 2.5-4 2.5 4z" fill="#E6C55A" opacity=".9"/>
   <!-- drawstring band -->
-  <rect x="18.5" y="19" width="27" height="5.5" rx="2.75" fill="#2B1B57"/>
-  <circle cx="24" cy="21.75" r="1.2" fill="#FFD36E"/><circle cx="32" cy="21.75" r="1.2" fill="#FFD36E"/><circle cx="40" cy="21.75" r="1.2" fill="#FFD36E"/>
+  <rect x="18.5" y="19" width="27" height="5.5" rx="2.75" fill="#000000"/>
+  <circle cx="24" cy="21.75" r="1.2" fill="#E6C55A"/><circle cx="32" cy="21.75" r="1.2" fill="#E6C55A"/><circle cx="40" cy="21.75" r="1.2" fill="#E6C55A"/>
   <!-- M chevron -->
-  <path d="M20.5 45V31.5L32 41l11.5-9.5V45" fill="none" stroke="#FFF3DC" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20.5 45V31.5L32 41l11.5-9.5V45" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </svg>

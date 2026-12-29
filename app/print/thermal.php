@@ -18,9 +18,9 @@ h1 { font-size: 1.35em; margin: 0; } h2 { font-size: 1.15em; margin: 6px 0 0; le
 .it { margin: 3px 0; } .it .n { font-weight: 700; }
 .grand { font-size: 1.25em; font-weight: 800; }
 table { width: 100%; border-collapse: collapse; font-size: .92em; } td, th { padding: 1px 0; text-align: left; vertical-align: top; } th { border-bottom: 1px solid #000; }
-.toolbar { display: flex; gap: 6px; justify-content: center; padding: 8px; background: #2B1B57; position: sticky; top: 0; font-family: sans-serif; }
-.toolbar a, .toolbar button { font: inherit; font-weight: 600; padding: 7px 12px; border-radius: 8px; border: 0; background: #fff; color: #2B1B57; text-decoration: none; cursor: pointer; }
-.toolbar .pri { background: #C4502A; color: #fff; }
+.toolbar { display: flex; gap: 6px; justify-content: center; padding: 8px; background: #000000; position: sticky; top: 0; font-family: sans-serif; }
+.toolbar a, .toolbar button { font: inherit; font-weight: 600; padding: 7px 12px; border-radius: 8px; border: 0; background: #fff; color: #000000; text-decoration: none; cursor: pointer; }
+.toolbar .pri { background: #722F37; color: #fff; }
 @media print { body { background: #fff; } .roll { margin: 0; width: auto; padding: 0; } .toolbar { display: none; } }
 </style></head>
 <body>
