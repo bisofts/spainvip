@@ -34,8 +34,8 @@
 MF.ready(() => {
   const { $ } = MF;
   $('#saveP').onclick = async () => { if (!$('#pf').reportValidity()) return; await MF.api('profile.update', MF.formData($('#pf'))); MF.toast('Profile saved', 'ok'); };
-  $('#pw').onsubmit = async () => { await MF.api('profile.password', MF.formData($('#pw'))); MF.toast('Password changed', 'ok'); $('#pw').reset(); };
-  $('#pin').onsubmit = async () => { await MF.api('profile.pin', MF.formData($('#pin'))); MF.toast('PIN saved', 'ok'); location.reload(); };
+  $('#pw').onsubmit = async e => { e.preventDefault(); await MF.api('profile.password', MF.formData($('#pw'))); MF.toast('Password changed', 'ok'); $('#pw').reset(); };
+  $('#pin').onsubmit = async e => { e.preventDefault(); await MF.api('profile.pin', MF.formData($('#pin'))); MF.toast('PIN saved', 'ok'); location.reload(); };
   $('#pinRm') && ($('#pinRm').onclick = async () => { await MF.api('profile.pin', { pin: '' }); location.reload(); });
   $('#avIn').onchange = async e => { const f = e.target.files[0]; if (!f) return; const fd = new FormData(); fd.append('avatar', f); await MF.api('profile.avatar', fd); location.reload(); };
   $('#avRm') && ($('#avRm').onclick = async () => { await MF.api('profile.avatar', { remove: 1 }); location.reload(); });
