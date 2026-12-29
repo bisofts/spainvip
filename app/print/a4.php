@@ -9,15 +9,15 @@ $tone = ['green' => '#1E8A5A', 'gold' => '#B7790F', 'danger' => '#C2362B', 'indi
 * { box-sizing: border-box; }
 body { margin: 0; font-family: 'Outfit', 'Segoe UI', Arial, sans-serif; color: #0D0B0B; font-size: 12.5px; background: #ECE9E6; }
 .sheet { width: 210mm; min-height: 297mm; margin: 16px auto; padding: 14mm 12mm; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.15); position: relative; }
-.kente { height: 6px; background: repeating-linear-gradient(90deg,#722F37 0 22px,#C9A227 22px 34px,#1E8A5A 34px 52px,#000000 52px 60px,#C9A227 60px 66px); margin: -14mm -12mm 10mm; }
+.kente { height: 6px; background: repeating-linear-gradient(90deg,#C8102E 0 22px,#C9A227 22px 34px,#1E8A5A 34px 52px,#000000 52px 60px,#C9A227 60px 66px); margin: -14mm -12mm 10mm; }
 .head { display: flex; justify-content: space-between; gap: 20px; align-items: flex-start; }
 .biz { display: flex; gap: 14px; align-items: center; }
 .biz img { max-height: 64px; max-width: 160px; object-fit: contain; }
 .biz h1 { margin: 0; font-size: 20px; color: #000000; }
-.biz .tag { color: #722F37; font-size: 11px; font-style: italic; }
+.biz .tag { color: #C8102E; font-size: 11px; font-style: italic; }
 .biz .lines { color: #524B4D; font-size: 11px; line-height: 1.5; }
 .doc { text-align: right; }
-.doc h2 { margin: 0; font-size: 24px; letter-spacing: .02em; text-transform: uppercase; color: #722F37; }
+.doc h2 { margin: 0; font-size: 24px; letter-spacing: .02em; text-transform: uppercase; color: #C8102E; }
 .doc .no { font-size: 14px; font-weight: 700; }
 .stamp { display: inline-block; margin-top: 6px; padding: 3px 12px; border: 2px solid currentColor; border-radius: 6px; font-weight: 800; letter-spacing: .12em; font-size: 11px; transform: rotate(-3deg); }
 .grid { display: flex; gap: 16px; margin: 18px 0 14px; }
@@ -35,7 +35,7 @@ table.items { width: 100%; border-collapse: collapse; margin-top: 6px; }
 .bottom .left { flex: 1; }
 .totals { width: 300px; border-collapse: collapse; }
 .totals td { padding: 5px 9px; }
-.totals .grand td { background: #F4E4E6; font-weight: 800; font-size: 14px; color: #4E1D24; }
+.totals .grand td { background: #FDE7EA; font-weight: 800; font-size: 14px; color: #9B0C23; }
 .totals .grand.danger td { background: #FADBD7; color: #C2362B; }
 .pays { margin-top: 8px; font-size: 11.5px; } .pays td { padding: 2px 9px; }
 .payvia { border: 1px dashed #C9A227; background: #FDF9EC; border-radius: 10px; padding: 10px 12px; margin-top: 10px; }
@@ -45,7 +45,7 @@ table.items { width: 100%; border-collapse: collapse; margin-top: 6px; }
 .foot { position: absolute; left: 12mm; right: 12mm; bottom: 10mm; display: flex; justify-content: space-between; color: #9A9395; font-size: 10px; border-top: 1px solid #EDEAE7; padding-top: 6px; }
 .toolbar { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; justify-content: center; padding: 10px; background: #000000; }
 .toolbar a, .toolbar button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 10px; border: 0; background: #fff; color: #000000; cursor: pointer; text-decoration: none; }
-.toolbar .pri { background: #722F37; color: #fff; }
+.toolbar .pri { background: #C8102E; color: #fff; }
 @media print { body { background: #fff; } .sheet { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 0; } .kente { margin: 0 0 8mm; } .toolbar { display: none; } .foot { position: fixed; left: 0; right: 0; bottom: 0; } }
 @media (max-width: 820px) { .sheet { width: auto; margin: 0; min-height: 0; padding: 18px 14px 60px; } .kente { margin: -18px -14px 16px; } .head, .grid, .bottom { flex-direction: column; } .doc { text-align: left; } .totals { width: 100%; } .items { font-size: 11px; } }
 </style></head>

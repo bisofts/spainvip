@@ -80,7 +80,7 @@
     const box = $('#cats');
     const chips = [`<button class="chip ${S.cat === 'all' ? 'on' : ''}" data-cat="all">All</button>`,
       `<button class="chip ${S.cat === 'fav' ? 'on' : ''}" data-cat="fav">★ Popular</button>`]
-      .concat(S.cats.map(c => `<button class="chip ${S.cat == c.id ? 'on' : ''}" data-cat="${c.id}"><i style="background:${esc(c.color || '#722F37')}"></i>${esc(c.name)}</button>`));
+      .concat(S.cats.map(c => `<button class="chip ${S.cat == c.id ? 'on' : ''}" data-cat="${c.id}"><i style="background:${esc(c.color || '#C8102E')}"></i>${esc(c.name)}</button>`));
     box.innerHTML = chips.join('');
   }
   const hue = s => { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return h; };

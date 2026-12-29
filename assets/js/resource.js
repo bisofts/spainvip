@@ -16,7 +16,7 @@
       case 'select': return wrap(`<select name="${name}" ${req}>${Object.entries(f.options).map(([k, v]) => `<option value="${esc(k)}" ${String(val) === k ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select>`);
       case 'ref': return wrap(`<select name="${name}" data-ref="${f.ref}" data-val="${esc(val)}"><option value="">${f.optional ? '— none —' : 'Choose…'}</option></select>`);
       case 'money': case 'number': return wrap(`<input type="number" step="any" inputmode="decimal" name="${name}" value="${esc(val)}" ${req} ${ph}>`);
-      case 'color': return wrap(`<input type="color" name="${name}" value="${esc(val || '#722F37')}">`);
+      case 'color': return wrap(`<input type="color" name="${name}" value="${esc(val || '#C8102E')}">`);
       default: {
         const list = f.list ? `list="dl-${name}"` : '';
         const dl = f.list ? `<datalist id="dl-${name}">${f.list.map(x => `<option value="${esc(x)}">`).join('')}</datalist>` : '';

@@ -14,7 +14,7 @@ return [
         'fields' => [
             'name'        => ['label' => 'Name', 'type' => 'text', 'required' => true],
             'code'        => ['label' => 'Code', 'type' => 'text'],
-            'color'       => ['label' => 'Colour on sell screen', 'type' => 'color', 'default' => '#722F37'],
+            'color'       => ['label' => 'Colour on sell screen', 'type' => 'color', 'default' => '#C8102E'],
             'description' => ['label' => 'Description', 'type' => 'textarea', 'full' => true],
             'is_active'   => ['label' => 'Active', 'type' => 'switch', 'default' => 1],
         ],

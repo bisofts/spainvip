@@ -1,6 +1,8 @@
 <?php
 $biz = Settings::get('business_name');
 $logo = Settings::get('business_logo');
+// Open on Quick PIN, unless nobody has set a PIN yet
+$pinFirst = (bool)DB::val('SELECT COUNT(*) FROM users WHERE pin_hash IS NOT NULL AND status="active"');
 ?><!doctype html>
 <html lang="en" data-theme="<?= e(Settings::get('default_theme', 'auto')) ?>">
 <head>
@@ -45,17 +47,17 @@ window.MF = {csrf: <?= json_encode(csrf_token()) ?>, icons: {}};
       <p class="muted">Sign in to start selling.</p>
 
       <div class="seg" style="margin:6px 0 18px" id="modeSeg">
-        <button type="button" class="on" data-mode="pw">Password</button>
-        <button type="button" data-mode="pin">Quick PIN</button>
+        <button type="button" class="<?= $pinFirst ? 'on' : '' ?>" data-mode="pin">Quick PIN</button>
+        <button type="button" class="<?= $pinFirst ? '' : 'on' ?>" data-mode="pw">Password</button>
       </div>
 
-      <form id="pwForm" autocomplete="on">
+      <form id="pwForm" autocomplete="on" class="<?= $pinFirst ? 'hide' : '' ?>">
         <div class="field"><label for="u">Username or email</label><input id="u" name="username" type="text" autocomplete="username" autocapitalize="none" required autofocus></div>
         <div class="field"><label for="pw">Password</label><input id="pw" name="password" type="password" autocomplete="current-password" required></div>
         <button class="btn btn-primary btn-lg btn-block" type="submit">Sign in</button>
       </form>
 
-      <form id="pinForm" class="hide">
+      <form id="pinForm" class="<?= $pinFirst ? '' : 'hide' ?>">
         <div class="pin-dots" id="pinDots"><i></i><i></i><i></i><i></i></div>
         <div class="pinpad" id="pinpad">
           <?php foreach ([1,2,3,4,5,6,7,8,9] as $n): ?><button type="button" data-k="<?= $n ?>"><?= $n ?></button><?php endforeach; ?>
